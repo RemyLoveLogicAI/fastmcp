@@ -1,7 +1,7 @@
 {
   "schema": "fastmcp-maintenance/1",
   "publisher": "fastmcp-actions",
-  "as_of": "2026-12-23T19:29:18Z",
+  "as_of": "2026-12-24T01:12:32Z",
   "automations": [
     {
       "id": "issue-link-gate",
@@ -10,20 +10,14 @@
       "cadence": "on each external PR change and each issue assignment",
       "runs_on": "github-actions",
       "state": "ok",
-      "last_ok_day": "2026-12-23",
+      "last_ok_day": "2026-12-24",
       "evidence_url": "https://github.com/PrefectHQ/fastmcp/actions/workflows/require-issue-link.yml",
       "window": "7d",
       "counts": {
-        "passed": 336,
-        "blocked": 62
+        "passed": 292,
+        "blocked": 57
       },
       "daily": [
-        {
-          "day": "2026-12-17",
-          "succeeded": 55,
-          "failed": 0,
-          "blocked": 7
-        },
         {
           "day": "2026-12-18",
           "succeeded": 38,
@@ -56,9 +50,15 @@
         },
         {
           "day": "2026-12-23",
-          "succeeded": 61,
+          "succeeded": 69,
           "failed": 0,
-          "blocked": 12
+          "blocked": 14
+        },
+        {
+          "day": "2026-12-24",
+          "succeeded": 3,
+          "failed": 0,
+          "blocked": 0
         }
       ]
     },
@@ -77,12 +77,6 @@
         "failed": 0
       },
       "daily": [
-        {
-          "day": "2026-12-17",
-          "succeeded": 0,
-          "failed": 0,
-          "blocked": 0
-        },
         {
           "day": "2026-12-18",
           "succeeded": 0,
@@ -118,6 +112,12 @@
           "succeeded": 0,
           "failed": 0,
           "blocked": 0
+        },
+        {
+          "day": "2026-12-24",
+          "succeeded": 0,
+          "failed": 0,
+          "blocked": 0
         }
       ]
     },
@@ -128,20 +128,14 @@
       "cadence": "on each new or edited PR",
       "runs_on": "github-actions",
       "state": "ok",
-      "last_ok_day": "2026-12-23",
+      "last_ok_day": "2026-12-24",
       "evidence_url": "https://github.com/PrefectHQ/fastmcp/actions/workflows/label-pr-type.yml",
       "window": "7d",
       "counts": {
-        "succeeded": 427,
+        "succeeded": 363,
         "failed": 2
       },
       "daily": [
-        {
-          "day": "2026-12-17",
-          "succeeded": 75,
-          "failed": 0,
-          "blocked": 0
-        },
         {
           "day": "2026-12-18",
           "succeeded": 38,
@@ -174,8 +168,14 @@
         },
         {
           "day": "2026-12-23",
-          "succeeded": 102,
+          "succeeded": 109,
           "failed": 2,
+          "blocked": 0
+        },
+        {
+          "day": "2026-12-24",
+          "succeeded": 4,
+          "failed": 0,
           "blocked": 0
         }
       ]
@@ -191,16 +191,10 @@
       "evidence_url": "https://github.com/PrefectHQ/fastmcp/actions/workflows/label-issue-type.yml",
       "window": "7d",
       "counts": {
-        "succeeded": 72,
+        "succeeded": 70,
         "failed": 0
       },
       "daily": [
-        {
-          "day": "2026-12-17",
-          "succeeded": 11,
-          "failed": 0,
-          "blocked": 0
-        },
         {
           "day": "2026-12-18",
           "succeeded": 7,
@@ -233,7 +227,13 @@
         },
         {
           "day": "2026-12-23",
-          "succeeded": 8,
+          "succeeded": 17,
+          "failed": 0,
+          "blocked": 0
+        },
+        {
+          "day": "2026-12-24",
+          "succeeded": 0,
           "failed": 0,
           "blocked": 0
         }
@@ -255,12 +255,6 @@
       },
       "daily": [
         {
-          "day": "2026-12-17",
-          "succeeded": 0,
-          "failed": 0,
-          "blocked": 0
-        },
-        {
           "day": "2026-12-18",
           "succeeded": 0,
           "failed": 0,
@@ -292,6 +286,12 @@
         },
         {
           "day": "2026-12-23",
+          "succeeded": 0,
+          "failed": 0,
+          "blocked": 0
+        },
+        {
+          "day": "2026-12-24",
           "succeeded": 0,
           "failed": 0,
           "blocked": 0
@@ -309,16 +309,10 @@
       "evidence_url": "https://github.com/PrefectHQ/fastmcp/actions/workflows/auto-close-duplicates.yml",
       "window": "7d",
       "counts": {
-        "succeeded": 14,
+        "succeeded": 12,
         "failed": 0
       },
       "daily": [
-        {
-          "day": "2026-12-17",
-          "succeeded": 2,
-          "failed": 0,
-          "blocked": 0
-        },
         {
           "day": "2026-12-18",
           "succeeded": 2,
@@ -352,6 +346,12 @@
         {
           "day": "2026-12-23",
           "succeeded": 2,
+          "failed": 0,
+          "blocked": 0
+        },
+        {
+          "day": "2026-12-24",
+          "succeeded": 0,
           "failed": 0,
           "blocked": 0
         }
@@ -373,12 +373,6 @@
       },
       "daily": [
         {
-          "day": "2026-12-17",
-          "succeeded": 0,
-          "failed": 0,
-          "blocked": 0
-        },
-        {
           "day": "2026-12-18",
           "succeeded": 0,
           "failed": 0,
@@ -413,6 +407,12 @@
           "succeeded": 0,
           "failed": 0,
           "blocked": 0
+        },
+        {
+          "day": "2026-12-24",
+          "succeeded": 0,
+          "failed": 0,
+          "blocked": 0
         }
       ]
     },
@@ -427,16 +427,10 @@
       "evidence_url": "https://github.com/PrefectHQ/fastmcp/actions/workflows/marvin-comment-on-issue.yml",
       "window": "7d",
       "counts": {
-        "succeeded": 222,
-        "failed": 22
+        "succeeded": 209,
+        "failed": 23
       },
       "daily": [
-        {
-          "day": "2026-12-17",
-          "succeeded": 14,
-          "failed": 1,
-          "blocked": 0
-        },
         {
           "day": "2026-12-18",
           "succeeded": 33,
@@ -469,8 +463,14 @@
         },
         {
           "day": "2026-12-23",
-          "succeeded": 28,
-          "failed": 4,
+          "succeeded": 29,
+          "failed": 5,
+          "blocked": 0
+        },
+        {
+          "day": "2026-12-24",
+          "succeeded": 0,
+          "failed": 1,
           "blocked": 0
         }
       ]
@@ -487,15 +487,9 @@
       "window": "7d",
       "counts": {
         "succeeded": 0,
-        "failed": 7
+        "failed": 6
       },
       "daily": [
-        {
-          "day": "2026-12-17",
-          "succeeded": 0,
-          "failed": 1,
-          "blocked": 0
-        },
         {
           "day": "2026-12-18",
           "succeeded": 0,
@@ -531,6 +525,12 @@
           "succeeded": 0,
           "failed": 1,
           "blocked": 0
+        },
+        {
+          "day": "2026-12-24",
+          "succeeded": 0,
+          "failed": 0,
+          "blocked": 0
         }
       ]
     },
@@ -549,12 +549,6 @@
         "failed": 0
       },
       "daily": [
-        {
-          "day": "2026-12-17",
-          "succeeded": 0,
-          "failed": 0,
-          "blocked": 0
-        },
         {
           "day": "2026-12-18",
           "succeeded": 0,
@@ -590,6 +584,12 @@
           "succeeded": 0,
           "failed": 0,
           "blocked": 0
+        },
+        {
+          "day": "2026-12-24",
+          "succeeded": 0,
+          "failed": 0,
+          "blocked": 0
         }
       ]
     },
@@ -604,16 +604,10 @@
       "evidence_url": "https://github.com/PrefectHQ/fastmcp/actions/workflows/deploy-docs.yml",
       "window": "7d",
       "counts": {
-        "succeeded": 2,
+        "succeeded": 1,
         "failed": 0
       },
       "daily": [
-        {
-          "day": "2026-12-17",
-          "succeeded": 1,
-          "failed": 0,
-          "blocked": 0
-        },
         {
           "day": "2026-12-18",
           "succeeded": 0,
@@ -649,6 +643,12 @@
           "succeeded": 0,
           "failed": 0,
           "blocked": 0
+        },
+        {
+          "day": "2026-12-24",
+          "succeeded": 0,
+          "failed": 0,
+          "blocked": 0
         }
       ]
     },
@@ -660,7 +660,7 @@
       "cadence": "twice daily",
       "runs_on": "github-actions",
       "state": "ok",
-      "last_ok_day": "2026-12-23",
+      "last_ok_day": "2026-12-24",
       "evidence_url": "https://github.com/PrefectHQ/fastmcp/pulls?q=is%3Apr+is%3Aopen+label%3Amissing-issue-link",
       "window": "now",
       "counts": {
@@ -671,8 +671,8 @@
     }
   ],
   "main": {
-    "sha": "0fd3aef603453a3735df474f731ca6c41ed19f6b",
-    "url": "https://github.com/PrefectHQ/fastmcp/commit/0fd3aef603453a3735df474f731ca6c41ed19f6b",
+    "sha": "cbd0fbe9544985c55282c279ed64cd4fdae57789",
+    "url": "https://github.com/PrefectHQ/fastmcp/commit/cbd0fbe9544985c55282c279ed64cd4fdae57789",
     "checks": [
       {
         "name": "Tests",
@@ -687,7 +687,7 @@
       {
         "name": "CodeQL",
         "state": "ok",
-        "url": "https://github.com/PrefectHQ/fastmcp/actions/runs/51366370885"
+        "url": "https://github.com/PrefectHQ/fastmcp/actions/runs/51461679545"
       }
     ]
   },
@@ -705,12 +705,12 @@
   "attention": {
     "schema": "fastmcp-attention/1",
     "repo": "PrefectHQ/fastmcp",
-    "as_of": "2026-12-23T19:28:01.628899+00:00",
+    "as_of": "2026-12-24T01:11:25.143761+00:00",
     "profile": "public-issue-signals",
     "judge": "jev",
     "assessment_model": "jev:jev-latest",
-    "judged": 86,
-    "examined": 95,
+    "judged": 96,
+    "examined": 102,
     "has_more": false,
     "selection": "newest open issues",
     "items": [
@@ -1893,6 +1893,82 @@
         ]
       },
       {
+        "number": 7735,
+        "title": "`result.data` renames fields with non-ASCII names (`a\u00f1o` becomes `a_o`, `\u59d3\u540d` becomes `field`)",
+        "url": "https://github.com/PrefectHQ/fastmcp/issues/7735",
+        "updated_at": "2026-12-24T00:19:45+00:00",
+        "score": 9.27,
+        "kind": "bug",
+        "judged": true,
+        "assessment": {
+          "kind": {
+            "bug": 1.0,
+            "regression": 0.0,
+            "feature": 0.0,
+            "question": 0.0,
+            "docs": 0.0,
+            "other": 0.0
+          },
+          "repro": 0.98,
+          "actionable": 1.0,
+          "severity": 0.6666666666666666,
+          "security": 0.03,
+          "spec": 0.26,
+          "downstream": 0.08
+        },
+        "input_digest": "65ade35b91b961ba62dfeae7d9529bcb2d80e3247feac5017a8ba1922985aa88",
+        "reasons": [
+          {
+            "signal": "regression",
+            "text": "possible regression",
+            "contribution": 2.46
+          },
+          {
+            "signal": "severity",
+            "text": "potential impact",
+            "contribution": 2.0
+          },
+          {
+            "signal": "release_proximity",
+            "text": "reported near a relevant release",
+            "contribution": 1.48
+          },
+          {
+            "signal": "repro",
+            "text": "reproduction provided",
+            "contribution": 1.47
+          },
+          {
+            "signal": "actionable",
+            "text": "actionable report",
+            "contribution": 1.0
+          },
+          {
+            "signal": "engagement",
+            "text": "community engagement",
+            "contribution": 0.36
+          },
+          {
+            "signal": "spec",
+            "text": "protocol conformance",
+            "contribution": 0.26
+          },
+          {
+            "signal": "security",
+            "text": "security-sensitive report",
+            "contribution": 0.12
+          },
+          {
+            "signal": "downstream",
+            "text": "downstream integration affected",
+            "contribution": 0.12
+          }
+        ],
+        "maintainer_replied": false,
+        "assigned": false,
+        "linked_prs": []
+      },
+      {
         "number": 7671,
         "title": "fastmcp discover and list --input-schema remove text in square brackets",
         "url": "https://github.com/PrefectHQ/fastmcp/issues/7671",
@@ -2219,6 +2295,77 @@
         "linked_prs": [
           7116
         ]
+      },
+      {
+        "number": 7655,
+        "title": "Forward tool list changes through proxies connected to a 2026-07-28 backend",
+        "url": "https://github.com/PrefectHQ/fastmcp/issues/7655",
+        "updated_at": "2026-12-22T19:06:44+00:00",
+        "score": 9.13,
+        "kind": "bug",
+        "judged": true,
+        "assessment": {
+          "kind": {
+            "bug": 1.0,
+            "regression": 0.0,
+            "feature": 0.0,
+            "question": 0.0,
+            "docs": 0.0,
+            "other": 0.0
+          },
+          "repro": 0.98,
+          "actionable": 0.995,
+          "severity": 0.62,
+          "security": 0.03,
+          "spec": 0.52,
+          "downstream": 0.18
+        },
+        "input_digest": "89d444419fe0183f57a65a7867456e42362492b00958ca6152b72cf0a0bc4fbc",
+        "reasons": [
+          {
+            "signal": "regression",
+            "text": "possible regression",
+            "contribution": 2.43
+          },
+          {
+            "signal": "severity",
+            "text": "potential impact",
+            "contribution": 1.86
+          },
+          {
+            "signal": "repro",
+            "text": "reproduction provided",
+            "contribution": 1.47
+          },
+          {
+            "signal": "release_proximity",
+            "text": "reported near a relevant release",
+            "contribution": 1.46
+          },
+          {
+            "signal": "actionable",
+            "text": "actionable report",
+            "contribution": 0.99
+          },
+          {
+            "signal": "spec",
+            "text": "protocol conformance",
+            "contribution": 0.52
+          },
+          {
+            "signal": "downstream",
+            "text": "downstream integration affected",
+            "contribution": 0.27
+          },
+          {
+            "signal": "security",
+            "text": "security-sensitive report",
+            "contribution": 0.12
+          }
+        ],
+        "maintainer_replied": false,
+        "assigned": false,
+        "linked_prs": []
       },
       {
         "number": 7283,
@@ -2563,6 +2710,82 @@
         ]
       },
       {
+        "number": 7603,
+        "title": "fastmcp discover aborts on a non-UTF-8 ~/.claude.json or Goose config.yaml",
+        "url": "https://github.com/PrefectHQ/fastmcp/issues/7603",
+        "updated_at": "2026-12-21T23:52:14+00:00",
+        "score": 8.97,
+        "kind": "bug",
+        "judged": true,
+        "assessment": {
+          "kind": {
+            "bug": 1.0,
+            "regression": 0.0,
+            "feature": 0.0,
+            "question": 0.0,
+            "docs": 0.0,
+            "other": 0.0
+          },
+          "repro": 0.98,
+          "actionable": 1.0,
+          "severity": 0.9,
+          "security": 0.05,
+          "spec": 0.09,
+          "downstream": 0.1
+        },
+        "input_digest": "938400d32476eef819848917069bc30f06a1deac2f1e069f27399159cfc4d638",
+        "reasons": [
+          {
+            "signal": "severity",
+            "text": "potential impact",
+            "contribution": 2.7
+          },
+          {
+            "signal": "neglect",
+            "text": "awaiting maintainer reply",
+            "contribution": 1.5
+          },
+          {
+            "signal": "repro",
+            "text": "reproduction provided",
+            "contribution": 1.47
+          },
+          {
+            "signal": "regression",
+            "text": "possible regression",
+            "contribution": 1.17
+          },
+          {
+            "signal": "actionable",
+            "text": "actionable report",
+            "contribution": 1.0
+          },
+          {
+            "signal": "release_proximity",
+            "text": "reported near a relevant release",
+            "contribution": 0.7
+          },
+          {
+            "signal": "security",
+            "text": "security-sensitive report",
+            "contribution": 0.2
+          },
+          {
+            "signal": "downstream",
+            "text": "downstream integration affected",
+            "contribution": 0.15
+          },
+          {
+            "signal": "spec",
+            "text": "protocol conformance",
+            "contribution": 0.09
+          }
+        ],
+        "maintainer_replied": false,
+        "assigned": false,
+        "linked_prs": []
+      },
+      {
         "number": 5782,
         "title": "Server-wide tasks=True default is ignored by add_tool() and the tools= constructor parameter",
         "url": "https://github.com/PrefectHQ/fastmcp/issues/5782",
@@ -2806,6 +3029,82 @@
         "linked_prs": []
       },
       {
+        "number": 7732,
+        "title": "`tools/list` dereferences every tool schema again on each request",
+        "url": "https://github.com/PrefectHQ/fastmcp/issues/7732",
+        "updated_at": "2026-12-23T20:07:53+00:00",
+        "score": 8.84,
+        "kind": "bug",
+        "judged": true,
+        "assessment": {
+          "kind": {
+            "bug": 0.99,
+            "regression": 0.0,
+            "feature": 0.01,
+            "question": 0.0,
+            "docs": 0.0,
+            "other": 0.0
+          },
+          "repro": 0.98,
+          "actionable": 1.0,
+          "severity": 0.6033333333333334,
+          "security": 0.03,
+          "spec": 0.06,
+          "downstream": 0.06
+        },
+        "input_digest": "ef8387c48ce373f14345a0c0af1eedb4fe8b5f410e0010b73e07b3db0575f19a",
+        "reasons": [
+          {
+            "signal": "regression",
+            "text": "possible regression",
+            "contribution": 2.46
+          },
+          {
+            "signal": "severity",
+            "text": "potential impact",
+            "contribution": 1.81
+          },
+          {
+            "signal": "release_proximity",
+            "text": "reported near a relevant release",
+            "contribution": 1.49
+          },
+          {
+            "signal": "repro",
+            "text": "reproduction provided",
+            "contribution": 1.47
+          },
+          {
+            "signal": "actionable",
+            "text": "actionable report",
+            "contribution": 1.0
+          },
+          {
+            "signal": "engagement",
+            "text": "community engagement",
+            "contribution": 0.36
+          },
+          {
+            "signal": "security",
+            "text": "security-sensitive report",
+            "contribution": 0.12
+          },
+          {
+            "signal": "downstream",
+            "text": "downstream integration affected",
+            "contribution": 0.09
+          },
+          {
+            "signal": "spec",
+            "text": "protocol conformance",
+            "contribution": 0.06
+          }
+        ],
+        "maintainer_replied": false,
+        "assigned": false,
+        "linked_prs": []
+      },
+      {
         "number": 7705,
         "title": "OpenAPI multipart tools send typed scalar arrays as Python list strings",
         "url": "https://github.com/PrefectHQ/fastmcp/issues/7705",
@@ -2875,6 +3174,94 @@
         "maintainer_replied": false,
         "assigned": false,
         "linked_prs": []
+      },
+      {
+        "number": 7531,
+        "title": "One HTTP timeout makes a multi-server proxy omit healthy tools from tools/list",
+        "url": "https://github.com/PrefectHQ/fastmcp/issues/7531",
+        "updated_at": "2026-12-23T22:48:25+00:00",
+        "score": 8.69,
+        "kind": "bug",
+        "judged": true,
+        "assessment": {
+          "kind": {
+            "bug": 1.0,
+            "regression": 0.0,
+            "feature": 0.0,
+            "question": 0.0,
+            "docs": 0.0,
+            "other": 0.0
+          },
+          "repro": 0.97,
+          "actionable": 1.0,
+          "severity": 0.6866666666666666,
+          "security": 0.03,
+          "spec": 0.2,
+          "downstream": 0.1
+        },
+        "input_digest": "1a4cc2bbed8526b7c2c28fe8fb35dee25c8fbb6dcad9e46654e16b48a2c47d9f",
+        "reasons": [
+          {
+            "signal": "severity",
+            "text": "potential impact",
+            "contribution": 2.06
+          },
+          {
+            "signal": "regression",
+            "text": "possible regression",
+            "contribution": 1.99
+          },
+          {
+            "signal": "neglect",
+            "text": "awaiting maintainer reply",
+            "contribution": 1.5
+          },
+          {
+            "signal": "handled",
+            "text": "assigned or linked to a fix",
+            "contribution": -1.5
+          },
+          {
+            "signal": "repro",
+            "text": "reproduction provided",
+            "contribution": 1.46
+          },
+          {
+            "signal": "release_proximity",
+            "text": "reported near a relevant release",
+            "contribution": 1.19
+          },
+          {
+            "signal": "actionable",
+            "text": "actionable report",
+            "contribution": 1.0
+          },
+          {
+            "signal": "engagement",
+            "text": "community engagement",
+            "contribution": 0.53
+          },
+          {
+            "signal": "spec",
+            "text": "protocol conformance",
+            "contribution": 0.2
+          },
+          {
+            "signal": "downstream",
+            "text": "downstream integration affected",
+            "contribution": 0.15
+          },
+          {
+            "signal": "security",
+            "text": "security-sensitive report",
+            "contribution": 0.12
+          }
+        ],
+        "maintainer_replied": false,
+        "assigned": false,
+        "linked_prs": [
+          7534
+        ]
       },
       {
         "number": 7506,
@@ -3043,94 +3430,6 @@
         "assigned": true,
         "linked_prs": [
           7167
-        ]
-      },
-      {
-        "number": 7531,
-        "title": "One HTTP timeout makes a multi-server proxy omit healthy tools from tools/list",
-        "url": "https://github.com/PrefectHQ/fastmcp/issues/7531",
-        "updated_at": "2026-12-19T11:08:27+00:00",
-        "score": 8.52,
-        "kind": "bug",
-        "judged": true,
-        "assessment": {
-          "kind": {
-            "bug": 1.0,
-            "regression": 0.0,
-            "feature": 0.0,
-            "question": 0.0,
-            "docs": 0.0,
-            "other": 0.0
-          },
-          "repro": 0.97,
-          "actionable": 1.0,
-          "severity": 0.6866666666666666,
-          "security": 0.03,
-          "spec": 0.2,
-          "downstream": 0.1
-        },
-        "input_digest": "1a4cc2bbed8526b7c2c28fe8fb35dee25c8fbb6dcad9e46654e16b48a2c47d9f",
-        "reasons": [
-          {
-            "signal": "severity",
-            "text": "potential impact",
-            "contribution": 2.06
-          },
-          {
-            "signal": "regression",
-            "text": "possible regression",
-            "contribution": 1.99
-          },
-          {
-            "signal": "neglect",
-            "text": "awaiting maintainer reply",
-            "contribution": 1.5
-          },
-          {
-            "signal": "handled",
-            "text": "assigned or linked to a fix",
-            "contribution": -1.5
-          },
-          {
-            "signal": "repro",
-            "text": "reproduction provided",
-            "contribution": 1.46
-          },
-          {
-            "signal": "release_proximity",
-            "text": "reported near a relevant release",
-            "contribution": 1.19
-          },
-          {
-            "signal": "actionable",
-            "text": "actionable report",
-            "contribution": 1.0
-          },
-          {
-            "signal": "engagement",
-            "text": "community engagement",
-            "contribution": 0.36
-          },
-          {
-            "signal": "spec",
-            "text": "protocol conformance",
-            "contribution": 0.2
-          },
-          {
-            "signal": "downstream",
-            "text": "downstream integration affected",
-            "contribution": 0.15
-          },
-          {
-            "signal": "security",
-            "text": "security-sensitive report",
-            "contribution": 0.12
-          }
-        ],
-        "maintainer_replied": false,
-        "assigned": false,
-        "linked_prs": [
-          7534
         ]
       },
       {
@@ -4052,77 +4351,6 @@
         ]
       },
       {
-        "number": 7603,
-        "title": "fastmcp discover aborts on a non-UTF-8 ~/.claude.json or Goose config.yaml",
-        "url": "https://github.com/PrefectHQ/fastmcp/issues/7603",
-        "updated_at": "2026-12-21T23:52:14+00:00",
-        "score": 7.47,
-        "kind": "bug",
-        "judged": true,
-        "assessment": {
-          "kind": {
-            "bug": 1.0,
-            "regression": 0.0,
-            "feature": 0.0,
-            "question": 0.0,
-            "docs": 0.0,
-            "other": 0.0
-          },
-          "repro": 0.98,
-          "actionable": 1.0,
-          "severity": 0.9,
-          "security": 0.05,
-          "spec": 0.09,
-          "downstream": 0.1
-        },
-        "input_digest": "938400d32476eef819848917069bc30f06a1deac2f1e069f27399159cfc4d638",
-        "reasons": [
-          {
-            "signal": "severity",
-            "text": "potential impact",
-            "contribution": 2.7
-          },
-          {
-            "signal": "repro",
-            "text": "reproduction provided",
-            "contribution": 1.47
-          },
-          {
-            "signal": "regression",
-            "text": "possible regression",
-            "contribution": 1.17
-          },
-          {
-            "signal": "actionable",
-            "text": "actionable report",
-            "contribution": 1.0
-          },
-          {
-            "signal": "release_proximity",
-            "text": "reported near a relevant release",
-            "contribution": 0.7
-          },
-          {
-            "signal": "security",
-            "text": "security-sensitive report",
-            "contribution": 0.2
-          },
-          {
-            "signal": "downstream",
-            "text": "downstream integration affected",
-            "contribution": 0.15
-          },
-          {
-            "signal": "spec",
-            "text": "protocol conformance",
-            "contribution": 0.09
-          }
-        ],
-        "maintainer_replied": false,
-        "assigned": false,
-        "linked_prs": []
-      },
-      {
         "number": 7659,
         "title": "A task waiting for input turns into `completed` after one hour",
         "url": "https://github.com/PrefectHQ/fastmcp/issues/7659",
@@ -4197,6 +4425,84 @@
         "maintainer_replied": false,
         "assigned": false,
         "linked_prs": []
+      },
+      {
+        "number": 7734,
+        "title": "OAuth client: Ctrl+C hangs a uvicorn app while the callback handler waits for the browser",
+        "url": "https://github.com/PrefectHQ/fastmcp/issues/7734",
+        "updated_at": "2026-12-23T23:58:34+00:00",
+        "score": 7.42,
+        "kind": "bug",
+        "judged": true,
+        "assessment": {
+          "kind": {
+            "bug": 1.0,
+            "regression": 0.0,
+            "feature": 0.0,
+            "question": 0.0,
+            "docs": 0.0,
+            "other": 0.0
+          },
+          "repro": 0.98,
+          "actionable": 1.0,
+          "severity": 0.6233333333333334,
+          "security": 0.05,
+          "spec": 0.06,
+          "downstream": 0.25
+        },
+        "input_digest": "cda9cce2afe2dc7222a4c1a377cb00935cf3a6cb62735b8fcd5a40939bfa8f31",
+        "reasons": [
+          {
+            "signal": "regression",
+            "text": "possible regression",
+            "contribution": 2.46
+          },
+          {
+            "signal": "severity",
+            "text": "potential impact",
+            "contribution": 1.87
+          },
+          {
+            "signal": "handled",
+            "text": "assigned or linked to a fix",
+            "contribution": -1.5
+          },
+          {
+            "signal": "release_proximity",
+            "text": "reported near a relevant release",
+            "contribution": 1.48
+          },
+          {
+            "signal": "repro",
+            "text": "reproduction provided",
+            "contribution": 1.47
+          },
+          {
+            "signal": "actionable",
+            "text": "actionable report",
+            "contribution": 1.0
+          },
+          {
+            "signal": "downstream",
+            "text": "downstream integration affected",
+            "contribution": 0.38
+          },
+          {
+            "signal": "security",
+            "text": "security-sensitive report",
+            "contribution": 0.2
+          },
+          {
+            "signal": "spec",
+            "text": "protocol conformance",
+            "contribution": 0.06
+          }
+        ],
+        "maintainer_replied": false,
+        "assigned": false,
+        "linked_prs": [
+          7744
+        ]
       },
       {
         "number": 7523,
@@ -4365,6 +4671,84 @@
         "assigned": true,
         "linked_prs": [
           7138
+        ]
+      },
+      {
+        "number": 7736,
+        "title": "`BM25SearchTransform` can't find camelCase tools by the words in their name",
+        "url": "https://github.com/PrefectHQ/fastmcp/issues/7736",
+        "updated_at": "2026-12-23T20:52:23+00:00",
+        "score": 7.28,
+        "kind": "bug",
+        "judged": true,
+        "assessment": {
+          "kind": {
+            "bug": 1.0,
+            "regression": 0.0,
+            "feature": 0.0,
+            "question": 0.0,
+            "docs": 0.0,
+            "other": 0.0
+          },
+          "repro": 0.98,
+          "actionable": 0.995,
+          "severity": 0.66,
+          "security": 0.03,
+          "spec": 0.08,
+          "downstream": 0.13
+        },
+        "input_digest": "9a215fad2e8ec0ba70dfdccee7d633dbbf076fb86203b3cdbe7cb2d2a602b9f2",
+        "reasons": [
+          {
+            "signal": "regression",
+            "text": "possible regression",
+            "contribution": 2.46
+          },
+          {
+            "signal": "severity",
+            "text": "potential impact",
+            "contribution": 1.98
+          },
+          {
+            "signal": "handled",
+            "text": "assigned or linked to a fix",
+            "contribution": -1.5
+          },
+          {
+            "signal": "release_proximity",
+            "text": "reported near a relevant release",
+            "contribution": 1.48
+          },
+          {
+            "signal": "repro",
+            "text": "reproduction provided",
+            "contribution": 1.47
+          },
+          {
+            "signal": "actionable",
+            "text": "actionable report",
+            "contribution": 0.99
+          },
+          {
+            "signal": "downstream",
+            "text": "downstream integration affected",
+            "contribution": 0.2
+          },
+          {
+            "signal": "security",
+            "text": "security-sensitive report",
+            "contribution": 0.12
+          },
+          {
+            "signal": "spec",
+            "text": "protocol conformance",
+            "contribution": 0.08
+          }
+        ],
+        "maintainer_replied": false,
+        "assigned": false,
+        "linked_prs": [
+          7746
         ]
       },
       {
@@ -5537,6 +5921,89 @@
         ]
       },
       {
+        "number": 7657,
+        "title": "`FormInput` forms submit no data",
+        "url": "https://github.com/PrefectHQ/fastmcp/issues/7657",
+        "updated_at": "2026-12-22T19:31:35+00:00",
+        "score": 5.94,
+        "kind": "bug",
+        "judged": true,
+        "assessment": {
+          "kind": {
+            "bug": 1.0,
+            "regression": 0.0,
+            "feature": 0.0,
+            "question": 0.0,
+            "docs": 0.0,
+            "other": 0.0
+          },
+          "repro": 0.96,
+          "actionable": 0.995,
+          "severity": 0.7000000000000001,
+          "security": 0.04,
+          "spec": 0.21,
+          "downstream": 0.15
+        },
+        "input_digest": "b7631d89a099766d9153949433915c4e26648040f42904b4d21f7fb8f9f98c11",
+        "reasons": [
+          {
+            "signal": "severity",
+            "text": "potential impact",
+            "contribution": 2.1
+          },
+          {
+            "signal": "handled",
+            "text": "assigned or linked to a fix",
+            "contribution": -1.5
+          },
+          {
+            "signal": "repro",
+            "text": "reproduction provided",
+            "contribution": 1.44
+          },
+          {
+            "signal": "regression",
+            "text": "possible regression",
+            "contribution": 1.22
+          },
+          {
+            "signal": "actionable",
+            "text": "actionable report",
+            "contribution": 0.99
+          },
+          {
+            "signal": "release_proximity",
+            "text": "reported near a relevant release",
+            "contribution": 0.73
+          },
+          {
+            "signal": "engagement",
+            "text": "community engagement",
+            "contribution": 0.36
+          },
+          {
+            "signal": "downstream",
+            "text": "downstream integration affected",
+            "contribution": 0.22
+          },
+          {
+            "signal": "spec",
+            "text": "protocol conformance",
+            "contribution": 0.21
+          },
+          {
+            "signal": "security",
+            "text": "security-sensitive report",
+            "contribution": 0.16
+          }
+        ],
+        "maintainer_replied": false,
+        "assigned": false,
+        "linked_prs": [
+          7690
+        ]
+      },
+      {
         "number": 7662,
         "title": "TS resource templates with a literal `?` in the URI never match",
         "url": "https://github.com/PrefectHQ/fastmcp/issues/7662",
@@ -5615,6 +6082,89 @@
         ]
       },
       {
+        "number": 7658,
+        "title": "Client returns `data=None` for results with a recursive dictionary type",
+        "url": "https://github.com/PrefectHQ/fastmcp/issues/7658",
+        "updated_at": "2026-12-23T14:08:11+00:00",
+        "score": 5.75,
+        "kind": "bug",
+        "judged": true,
+        "assessment": {
+          "kind": {
+            "bug": 1.0,
+            "regression": 0.0,
+            "feature": 0.0,
+            "question": 0.0,
+            "docs": 0.0,
+            "other": 0.0
+          },
+          "repro": 0.98,
+          "actionable": 0.99,
+          "severity": 0.68,
+          "security": 0.03,
+          "spec": 0.17,
+          "downstream": 0.1
+        },
+        "input_digest": "775afcd552a68f6b59fe63d6b4f40e613eee27ab98f6f085048cee97d3ae41b5",
+        "reasons": [
+          {
+            "signal": "severity",
+            "text": "potential impact",
+            "contribution": 2.04
+          },
+          {
+            "signal": "handled",
+            "text": "assigned or linked to a fix",
+            "contribution": -1.5
+          },
+          {
+            "signal": "repro",
+            "text": "reproduction provided",
+            "contribution": 1.47
+          },
+          {
+            "signal": "regression",
+            "text": "possible regression",
+            "contribution": 1.22
+          },
+          {
+            "signal": "actionable",
+            "text": "actionable report",
+            "contribution": 0.99
+          },
+          {
+            "signal": "release_proximity",
+            "text": "reported near a relevant release",
+            "contribution": 0.73
+          },
+          {
+            "signal": "engagement",
+            "text": "community engagement",
+            "contribution": 0.36
+          },
+          {
+            "signal": "spec",
+            "text": "protocol conformance",
+            "contribution": 0.17
+          },
+          {
+            "signal": "downstream",
+            "text": "downstream integration affected",
+            "contribution": 0.15
+          },
+          {
+            "signal": "security",
+            "text": "security-sensitive report",
+            "contribution": 0.12
+          }
+        ],
+        "maintainer_replied": false,
+        "assigned": false,
+        "linked_prs": [
+          1
+        ]
+      },
+      {
         "number": 7707,
         "title": "ResourcesAsTools/PromptsAsTools: synthetic-name collision makes tools/list and tools/call disagree",
         "url": "https://github.com/PrefectHQ/fastmcp/issues/7707",
@@ -5690,6 +6240,84 @@
         "assigned": false,
         "linked_prs": [
           7708
+        ]
+      },
+      {
+        "number": 7729,
+        "title": "[TS] OpenAPI resource reads fail on 204 responses with a JSON content type",
+        "url": "https://github.com/PrefectHQ/fastmcp/issues/7729",
+        "updated_at": "2026-12-23T15:33:56+00:00",
+        "score": 5.6,
+        "kind": "bug",
+        "judged": true,
+        "assessment": {
+          "kind": {
+            "bug": 1.0,
+            "regression": 0.0,
+            "feature": 0.0,
+            "question": 0.0,
+            "docs": 0.0,
+            "other": 0.0
+          },
+          "repro": 0.97,
+          "actionable": 1.0,
+          "severity": 0.69,
+          "security": 0.03,
+          "spec": 0.31,
+          "downstream": 0.1
+        },
+        "input_digest": "e9de8a90e62984cd28ce8c233d6c8385b91656aa93248529c201bb0baaf6c3d5",
+        "reasons": [
+          {
+            "signal": "severity",
+            "text": "potential impact",
+            "contribution": 2.07
+          },
+          {
+            "signal": "handled",
+            "text": "assigned or linked to a fix",
+            "contribution": -1.5
+          },
+          {
+            "signal": "repro",
+            "text": "reproduction provided",
+            "contribution": 1.46
+          },
+          {
+            "signal": "regression",
+            "text": "possible regression",
+            "contribution": 1.25
+          },
+          {
+            "signal": "actionable",
+            "text": "actionable report",
+            "contribution": 1.0
+          },
+          {
+            "signal": "release_proximity",
+            "text": "reported near a relevant release",
+            "contribution": 0.75
+          },
+          {
+            "signal": "spec",
+            "text": "protocol conformance",
+            "contribution": 0.31
+          },
+          {
+            "signal": "downstream",
+            "text": "downstream integration affected",
+            "contribution": 0.15
+          },
+          {
+            "signal": "security",
+            "text": "security-sensitive report",
+            "contribution": 0.12
+          }
+        ],
+        "maintainer_replied": false,
+        "assigned": false,
+        "linked_prs": [
+          7730
         ]
       },
       {
@@ -6000,6 +6628,84 @@
         "assigned": false,
         "linked_prs": [
           7682
+        ]
+      },
+      {
+        "number": 7726,
+        "title": "Background task tools fail when a dependency owns an argument the tool doesn't declare",
+        "url": "https://github.com/PrefectHQ/fastmcp/issues/7726",
+        "updated_at": "2026-12-23T15:01:18+00:00",
+        "score": 5.35,
+        "kind": "bug",
+        "judged": true,
+        "assessment": {
+          "kind": {
+            "bug": 1.0,
+            "regression": 0.0,
+            "feature": 0.0,
+            "question": 0.0,
+            "docs": 0.0,
+            "other": 0.0
+          },
+          "repro": 0.98,
+          "actionable": 1.0,
+          "severity": 0.69,
+          "security": 0.03,
+          "spec": 0.14,
+          "downstream": 0.16
+        },
+        "input_digest": "01b48526aa027c03ae72449dba48fa983b4166fea03e79752b50a2484e1b52ea",
+        "reasons": [
+          {
+            "signal": "severity",
+            "text": "potential impact",
+            "contribution": 2.07
+          },
+          {
+            "signal": "handled",
+            "text": "assigned or linked to a fix",
+            "contribution": -1.5
+          },
+          {
+            "signal": "repro",
+            "text": "reproduction provided",
+            "contribution": 1.47
+          },
+          {
+            "signal": "regression",
+            "text": "possible regression",
+            "contribution": 1.13
+          },
+          {
+            "signal": "actionable",
+            "text": "actionable report",
+            "contribution": 1.0
+          },
+          {
+            "signal": "release_proximity",
+            "text": "reported near a relevant release",
+            "contribution": 0.68
+          },
+          {
+            "signal": "downstream",
+            "text": "downstream integration affected",
+            "contribution": 0.24
+          },
+          {
+            "signal": "spec",
+            "text": "protocol conformance",
+            "contribution": 0.14
+          },
+          {
+            "signal": "security",
+            "text": "security-sensitive report",
+            "contribution": 0.12
+          }
+        ],
+        "maintainer_replied": false,
+        "assigned": false,
+        "linked_prs": [
+          7727
         ]
       },
       {
@@ -6544,6 +7250,92 @@
         "linked_prs": []
       },
       {
+        "number": 7654,
+        "title": "Let TypeScript tools stop downstream work when a client cancels a call",
+        "url": "https://github.com/PrefectHQ/fastmcp/issues/7654",
+        "updated_at": "2026-12-22T17:40:38+00:00",
+        "score": 3.72,
+        "kind": "feature",
+        "judged": true,
+        "assessment": {
+          "kind": {
+            "bug": 0.18,
+            "regression": 0.0,
+            "feature": 0.82,
+            "question": 0.0,
+            "docs": 0.0,
+            "other": 0.0
+          },
+          "repro": 0.39,
+          "actionable": 0.96,
+          "severity": 0.68,
+          "security": 0.05,
+          "spec": 0.29,
+          "downstream": 0.1
+        },
+        "input_digest": "6a929760dd6a151273c1fc6df2036bfcb8019bfda89abc33046781d4c12dfc09",
+        "reasons": [
+          {
+            "signal": "severity",
+            "text": "potential impact",
+            "contribution": 2.04
+          },
+          {
+            "signal": "feature_label",
+            "text": "enhancement label",
+            "contribution": -1.0
+          },
+          {
+            "signal": "actionable",
+            "text": "actionable report",
+            "contribution": 0.96
+          },
+          {
+            "signal": "feature",
+            "text": "enhancement request",
+            "contribution": -0.82
+          },
+          {
+            "signal": "release_proximity",
+            "text": "reported near a relevant release",
+            "contribution": 0.73
+          },
+          {
+            "signal": "repro",
+            "text": "reproduction provided",
+            "contribution": 0.58
+          },
+          {
+            "signal": "engagement",
+            "text": "community engagement",
+            "contribution": 0.36
+          },
+          {
+            "signal": "spec",
+            "text": "protocol conformance",
+            "contribution": 0.29
+          },
+          {
+            "signal": "regression",
+            "text": "possible regression",
+            "contribution": 0.22
+          },
+          {
+            "signal": "security",
+            "text": "security-sensitive report",
+            "contribution": 0.2
+          },
+          {
+            "signal": "downstream",
+            "text": "downstream integration affected",
+            "contribution": 0.15
+          }
+        ],
+        "maintainer_replied": false,
+        "assigned": false,
+        "linked_prs": []
+      },
+      {
         "number": 7566,
         "title": "moshaverehoghooghialain.ir",
         "url": "https://github.com/PrefectHQ/fastmcp/issues/7566",
@@ -6603,82 +7395,6 @@
             "signal": "spec",
             "text": "protocol conformance",
             "contribution": 0.15
-          }
-        ],
-        "maintainer_replied": false,
-        "assigned": false,
-        "linked_prs": []
-      },
-      {
-        "number": 7689,
-        "title": "Add a TypeScript equivalent of ClientGroup",
-        "url": "https://github.com/PrefectHQ/fastmcp/issues/7689",
-        "updated_at": "2026-12-22T21:24:15+00:00",
-        "score": 3.34,
-        "kind": "feature",
-        "judged": true,
-        "assessment": {
-          "kind": {
-            "bug": 0.0,
-            "regression": 0.0,
-            "feature": 1.0,
-            "question": 0.0,
-            "docs": 0.0,
-            "other": 0.0
-          },
-          "repro": 0.97,
-          "actionable": 0.995,
-          "severity": 0.6133333333333334,
-          "security": 0.03,
-          "spec": 0.11,
-          "downstream": 0.07
-        },
-        "input_digest": "f4c5f606672c72e60415a9d2806cc84fb854a58c19c2a53cb7675d872c115afb",
-        "reasons": [
-          {
-            "signal": "severity",
-            "text": "potential impact",
-            "contribution": 1.84
-          },
-          {
-            "signal": "repro",
-            "text": "reproduction provided",
-            "contribution": 1.46
-          },
-          {
-            "signal": "feature_label",
-            "text": "enhancement label",
-            "contribution": -1.0
-          },
-          {
-            "signal": "feature",
-            "text": "enhancement request",
-            "contribution": -1.0
-          },
-          {
-            "signal": "actionable",
-            "text": "actionable report",
-            "contribution": 0.99
-          },
-          {
-            "signal": "release_proximity",
-            "text": "reported near a relevant release",
-            "contribution": 0.72
-          },
-          {
-            "signal": "security",
-            "text": "security-sensitive report",
-            "contribution": 0.12
-          },
-          {
-            "signal": "spec",
-            "text": "protocol conformance",
-            "contribution": 0.11
-          },
-          {
-            "signal": "downstream",
-            "text": "downstream integration affected",
-            "contribution": 0.11
           }
         ],
         "maintainer_replied": false,
@@ -7071,6 +7787,94 @@
         "linked_prs": []
       },
       {
+        "number": 7689,
+        "title": "Add a TypeScript equivalent of ClientGroup",
+        "url": "https://github.com/PrefectHQ/fastmcp/issues/7689",
+        "updated_at": "2026-12-23T20:57:19+00:00",
+        "score": 2.2,
+        "kind": "feature",
+        "judged": true,
+        "assessment": {
+          "kind": {
+            "bug": 0.0,
+            "regression": 0.0,
+            "feature": 1.0,
+            "question": 0.0,
+            "docs": 0.0,
+            "other": 0.0
+          },
+          "repro": 0.97,
+          "actionable": 0.995,
+          "severity": 0.6133333333333334,
+          "security": 0.03,
+          "spec": 0.11,
+          "downstream": 0.07
+        },
+        "input_digest": "f4c5f606672c72e60415a9d2806cc84fb854a58c19c2a53cb7675d872c115afb",
+        "reasons": [
+          {
+            "signal": "severity",
+            "text": "potential impact",
+            "contribution": 1.84
+          },
+          {
+            "signal": "handled",
+            "text": "assigned or linked to a fix",
+            "contribution": -1.5
+          },
+          {
+            "signal": "repro",
+            "text": "reproduction provided",
+            "contribution": 1.46
+          },
+          {
+            "signal": "feature_label",
+            "text": "enhancement label",
+            "contribution": -1.0
+          },
+          {
+            "signal": "feature",
+            "text": "enhancement request",
+            "contribution": -1.0
+          },
+          {
+            "signal": "actionable",
+            "text": "actionable report",
+            "contribution": 0.99
+          },
+          {
+            "signal": "release_proximity",
+            "text": "reported near a relevant release",
+            "contribution": 0.72
+          },
+          {
+            "signal": "engagement",
+            "text": "community engagement",
+            "contribution": 0.36
+          },
+          {
+            "signal": "security",
+            "text": "security-sensitive report",
+            "contribution": 0.12
+          },
+          {
+            "signal": "spec",
+            "text": "protocol conformance",
+            "contribution": 0.11
+          },
+          {
+            "signal": "downstream",
+            "text": "downstream integration affected",
+            "contribution": 0.11
+          }
+        ],
+        "maintainer_replied": false,
+        "assigned": false,
+        "linked_prs": [
+          7745
+        ]
+      },
+      {
         "number": 7237,
         "title": "AWS Cognito integration does not support Cognito's native DCR and CIMD",
         "url": "https://github.com/PrefectHQ/fastmcp/issues/7237",
@@ -7323,20 +8127,20 @@
         "linked_prs": []
       },
       {
-        "number": 7732,
-        "title": "`tools/list` dereferences every tool schema again on each request",
-        "url": "https://github.com/PrefectHQ/fastmcp/issues/7732",
-        "updated_at": "2026-12-23T18:08:10+00:00",
-        "score": 1.49,
+        "number": 7737,
+        "title": "Parameter descriptions are lost when a Sphinx or NumPy docstring has an `Example:` or `Note:` section",
+        "url": "https://github.com/PrefectHQ/fastmcp/issues/7737",
+        "updated_at": "2026-12-23T21:18:26+00:00",
+        "score": 1.47,
         "kind": "unclassified",
         "judged": false,
         "assessment": null,
-        "input_digest": "ef8387c48ce373f14345a0c0af1eedb4fe8b5f410e0010b73e07b3db0575f19a",
+        "input_digest": "c8e3e53b03c3db71c21f8d7fe94afa689a51f79d23e8363a5f0caa488b5e6ad0",
         "reasons": [
           {
             "signal": "release_proximity",
             "text": "reported near a relevant release",
-            "contribution": 1.49
+            "contribution": 1.47
           }
         ],
         "maintainer_replied": false,
@@ -7344,20 +8148,41 @@
         "linked_prs": []
       },
       {
-        "number": 7655,
-        "title": "Forward tool list changes through proxies connected to a 2026-07-28 backend",
-        "url": "https://github.com/PrefectHQ/fastmcp/issues/7655",
-        "updated_at": "2026-12-22T19:06:44+00:00",
-        "score": 1.46,
+        "number": 7738,
+        "title": "OpenAPI tools send `None` as text for nulls inside object and array parameters",
+        "url": "https://github.com/PrefectHQ/fastmcp/issues/7738",
+        "updated_at": "2026-12-23T21:17:08+00:00",
+        "score": 1.47,
         "kind": "unclassified",
         "judged": false,
         "assessment": null,
-        "input_digest": "89d444419fe0183f57a65a7867456e42362492b00958ca6152b72cf0a0bc4fbc",
+        "input_digest": "8c111a9e26ee9fd9ba75e1bff3dfaad2582584b0835679582d7f95abe8f0033e",
         "reasons": [
           {
             "signal": "release_proximity",
             "text": "reported near a relevant release",
-            "contribution": 1.46
+            "contribution": 1.47
+          }
+        ],
+        "maintainer_replied": false,
+        "assigned": false,
+        "linked_prs": []
+      },
+      {
+        "number": 7739,
+        "title": "`OpenAISamplingHandler` sends `tool_choice` without tools, which OpenAI rejects",
+        "url": "https://github.com/PrefectHQ/fastmcp/issues/7739",
+        "updated_at": "2026-12-23T21:59:01+00:00",
+        "score": 1.47,
+        "kind": "unclassified",
+        "judged": false,
+        "assessment": null,
+        "input_digest": "2ed551326a1d1156564954d021bbb39ccf81ecc80dd97463496b43a1b023eb0f",
+        "reasons": [
+          {
+            "signal": "release_proximity",
+            "text": "reported near a relevant release",
+            "contribution": 1.47
           }
         ],
         "maintainer_replied": false,
@@ -7562,6 +8387,39 @@
         ]
       },
       {
+        "number": 7740,
+        "title": "fastmcp install claude-code fails when the server name has a space or dot",
+        "url": "https://github.com/PrefectHQ/fastmcp/issues/7740",
+        "updated_at": "2026-12-24T00:57:31+00:00",
+        "score": 0.33,
+        "kind": "unclassified",
+        "judged": false,
+        "assessment": null,
+        "input_digest": "b700d1c769abfb39e136fa4eaf076fd572483ef3351eb282eceb0380b949e47c",
+        "reasons": [
+          {
+            "signal": "handled",
+            "text": "assigned or linked to a fix",
+            "contribution": -1.5
+          },
+          {
+            "signal": "release_proximity",
+            "text": "reported near a relevant release",
+            "contribution": 1.47
+          },
+          {
+            "signal": "engagement",
+            "text": "community engagement",
+            "contribution": 0.36
+          }
+        ],
+        "maintainer_replied": false,
+        "assigned": true,
+        "linked_prs": [
+          7741
+        ]
+      },
+      {
         "number": 6816,
         "title": "Tasks: let a server accept tasks without running an embedded worker",
         "url": "https://github.com/PrefectHQ/fastmcp/issues/6816",
@@ -7719,37 +8577,6 @@
         "linked_prs": []
       },
       {
-        "number": 7654,
-        "title": "Let TypeScript tools stop downstream work when a client cancels a call",
-        "url": "https://github.com/PrefectHQ/fastmcp/issues/7654",
-        "updated_at": "2026-12-22T17:40:38+00:00",
-        "score": 0.09,
-        "kind": "unclassified",
-        "judged": false,
-        "assessment": null,
-        "input_digest": "6a929760dd6a151273c1fc6df2036bfcb8019bfda89abc33046781d4c12dfc09",
-        "reasons": [
-          {
-            "signal": "feature_label",
-            "text": "enhancement label",
-            "contribution": -1.0
-          },
-          {
-            "signal": "release_proximity",
-            "text": "reported near a relevant release",
-            "contribution": 0.73
-          },
-          {
-            "signal": "engagement",
-            "text": "community engagement",
-            "contribution": 0.36
-          }
-        ],
-        "maintainer_replied": false,
-        "assigned": false,
-        "linked_prs": []
-      },
-      {
         "number": 7650,
         "title": "Forward argument completion through create_proxy()",
         "url": "https://github.com/PrefectHQ/fastmcp/issues/7650",
@@ -7774,72 +8601,6 @@
         "maintainer_replied": false,
         "assigned": false,
         "linked_prs": []
-      },
-      {
-        "number": 7657,
-        "title": "`FormInput` forms submit no data",
-        "url": "https://github.com/PrefectHQ/fastmcp/issues/7657",
-        "updated_at": "2026-12-22T19:31:35+00:00",
-        "score": -0.41,
-        "kind": "unclassified",
-        "judged": false,
-        "assessment": null,
-        "input_digest": "b7631d89a099766d9153949433915c4e26648040f42904b4d21f7fb8f9f98c11",
-        "reasons": [
-          {
-            "signal": "handled",
-            "text": "assigned or linked to a fix",
-            "contribution": -1.5
-          },
-          {
-            "signal": "release_proximity",
-            "text": "reported near a relevant release",
-            "contribution": 0.73
-          },
-          {
-            "signal": "engagement",
-            "text": "community engagement",
-            "contribution": 0.36
-          }
-        ],
-        "maintainer_replied": false,
-        "assigned": false,
-        "linked_prs": [
-          7690
-        ]
-      },
-      {
-        "number": 7658,
-        "title": "Client returns `data=None` for results with a recursive dictionary type",
-        "url": "https://github.com/PrefectHQ/fastmcp/issues/7658",
-        "updated_at": "2026-12-23T14:08:11+00:00",
-        "score": -0.41,
-        "kind": "unclassified",
-        "judged": false,
-        "assessment": null,
-        "input_digest": "775afcd552a68f6b59fe63d6b4f40e613eee27ab98f6f085048cee97d3ae41b5",
-        "reasons": [
-          {
-            "signal": "handled",
-            "text": "assigned or linked to a fix",
-            "contribution": -1.5
-          },
-          {
-            "signal": "release_proximity",
-            "text": "reported near a relevant release",
-            "contribution": 0.73
-          },
-          {
-            "signal": "engagement",
-            "text": "community engagement",
-            "contribution": 0.36
-          }
-        ],
-        "maintainer_replied": false,
-        "assigned": false,
-        "linked_prs": [
-          1
-        ]
       },
       {
         "number": 4895,
@@ -7921,62 +8682,6 @@
         "maintainer_replied": true,
         "assigned": true,
         "linked_prs": []
-      },
-      {
-        "number": 7729,
-        "title": "[TS] OpenAPI resource reads fail on 204 responses with a JSON content type",
-        "url": "https://github.com/PrefectHQ/fastmcp/issues/7729",
-        "updated_at": "2026-12-23T15:33:56+00:00",
-        "score": -0.75,
-        "kind": "unclassified",
-        "judged": false,
-        "assessment": null,
-        "input_digest": "e9de8a90e62984cd28ce8c233d6c8385b91656aa93248529c201bb0baaf6c3d5",
-        "reasons": [
-          {
-            "signal": "handled",
-            "text": "assigned or linked to a fix",
-            "contribution": -1.5
-          },
-          {
-            "signal": "release_proximity",
-            "text": "reported near a relevant release",
-            "contribution": 0.75
-          }
-        ],
-        "maintainer_replied": false,
-        "assigned": false,
-        "linked_prs": [
-          7730
-        ]
-      },
-      {
-        "number": 7726,
-        "title": "Background task tools fail when a dependency owns an argument the tool doesn't declare",
-        "url": "https://github.com/PrefectHQ/fastmcp/issues/7726",
-        "updated_at": "2026-12-23T15:01:18+00:00",
-        "score": -0.82,
-        "kind": "unclassified",
-        "judged": false,
-        "assessment": null,
-        "input_digest": "01b48526aa027c03ae72449dba48fa983b4166fea03e79752b50a2484e1b52ea",
-        "reasons": [
-          {
-            "signal": "handled",
-            "text": "assigned or linked to a fix",
-            "contribution": -1.5
-          },
-          {
-            "signal": "release_proximity",
-            "text": "reported near a relevant release",
-            "contribution": 0.68
-          }
-        ],
-        "maintainer_replied": false,
-        "assigned": false,
-        "linked_prs": [
-          7727
-        ]
       }
     ]
   }
